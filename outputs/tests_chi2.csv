@@ -1,0 +1,16 @@
+variable_1,variable_2,chi2,ddl,p_value,V_cramer,dependance_5%
+Gender,Education_Level,7.2868,5,0.2002,0.0268,False
+Gender,Marital_Status,3.8754,3,0.2752,0.0196,False
+Gender,Income_Category,7135.1764,4,0.0,0.8394,True
+Gender,Card_Category,75.0104,3,0.0,0.0861,True
+Gender,Attrition_Flag,13.8656,1,0.0002,0.037,True
+Education_Level,Marital_Status,17.6985,15,0.2788,0.0241,False
+Education_Level,Income_Category,26.6546,20,0.1453,0.0257,False
+Education_Level,Card_Category,16.2387,15,0.3664,0.0231,False
+Education_Level,Attrition_Flag,11.2609,5,0.0464,0.0333,True
+Marital_Status,Income_Category,14.897,12,0.2471,0.0221,False
+Marital_Status,Card_Category,32.2471,9,0.0002,0.0326,True
+Marital_Status,Attrition_Flag,6.0561,3,0.1089,0.0245,False
+Income_Category,Card_Category,93.0003,12,0.0,0.0553,True
+Income_Category,Attrition_Flag,12.7464,4,0.0126,0.0355,True
+Card_Category,Attrition_Flag,2.2342,3,0.5252,0.0149,False

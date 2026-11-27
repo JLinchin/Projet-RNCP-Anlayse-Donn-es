@@ -1,0 +1,21 @@
+variable,type_informatique,type_statistique,manquants,manquants_%,modalites_distinctes,exemple
+Attrition_Flag,int64,qualitative binaire,0,0.0,2,0
+Customer_Age,int64,quantitative discrète,0,0.0,45,45
+Gender,str,qualitative binaire,0,0.0,2,M
+Dependent_count,int64,quantitative discrète,0,0.0,6,3
+Education_Level,str,qualitative ordinale,0,0.0,7,High School
+Marital_Status,str,qualitative nominale,0,0.0,4,Married
+Income_Category,str,qualitative ordinale,0,0.0,6,$60K - $80K
+Card_Category,str,qualitative ordinale,0,0.0,4,Blue
+Months_on_book,int64,quantitative discrète,0,0.0,44,39
+Total_Relationship_Count,int64,quantitative discrète,0,0.0,6,5
+Months_Inactive_12_mon,int64,quantitative discrète,0,0.0,7,1
+Contacts_Count_12_mon,int64,quantitative discrète,0,0.0,7,3
+Credit_Limit,float64,quantitative continue,0,0.0,6205,12691.0
+Total_Revolving_Bal,int64,quantitative discrète,0,0.0,1974,777
+Avg_Open_To_Buy,float64,quantitative continue,0,0.0,6813,11914.0
+Total_Amt_Chng_Q4_Q1,float64,quantitative continue,0,0.0,1158,1.335
+Total_Trans_Amt,int64,quantitative discrète,0,0.0,5033,1144
+Total_Trans_Ct,int64,quantitative discrète,0,0.0,126,42
+Total_Ct_Chng_Q4_Q1,float64,quantitative continue,0,0.0,830,1.625
+Avg_Utilization_Ratio,float64,quantitative continue,0,0.0,964,0.061

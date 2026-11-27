@@ -1,0 +1,22 @@
+variable,modalite,frequence_%
+Gender,F,52.91
+Gender,M,47.09
+Education_Level,Graduate,45.89
+Education_Level,High School,19.88
+Education_Level,Uneducated,14.68
+Education_Level,College,10.0
+Education_Level,Post-Graduate,5.1
+Education_Level,Doctorate,4.45
+Marital_Status,Married,46.28
+Marital_Status,Single,38.94
+Marital_Status,Unknown,7.4
+Marital_Status,Divorced,7.39
+Income_Category,Less than $40K,46.14
+Income_Category,$40K - $60K,17.68
+Income_Category,$80K - $120K,15.16
+Income_Category,$60K - $80K,13.84
+Income_Category,$120K +,7.18
+Card_Category,Blue,93.18
+Card_Category,Silver,5.48
+Card_Category,Gold,1.15
+Card_Category,Platinum,0.2
